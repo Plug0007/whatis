@@ -1,0 +1,10 @@
+[25/12/23, 10:15:30 AM] John Doe: Hello there! Welcome to WhatIs.
+[25/12/23, 10:15:45 AM] You: Hey John! The dark mode looks awesome.
+[25/12/23, 10:16:00 AM] John Doe: Yeah, the pixel-perfect styling is crazy!
+[25/12/23, 10:16:15 AM] John Doe: It even supports multi-line text perfectly.
+Let me show you.
+This is line 3!
+[25/12/23, 10:16:30 AM] You: Nice! And media omit tags?
+[25/12/23, 10:16:45 AM] John Doe: <Media omitted>
+[25/12/23, 10:16:45 AM] You: Perfect.
+[25/12/23, 10:17:00 AM] System: John Doe changed the group subject to "WhatIs Testing"
